@@ -9,9 +9,10 @@ Author: **Hugo Coutinho de Castro Dutra**.
 
 ## Why this project
 
-Speech-recognition systems usually report one score for "Portuguese". But Portuguese has two national
-standards, **European (pt-PT)** and **Brazilian (pt-BR)**, with clearly different pronunciation, and open
-speech data is dominated by Brazil. In Mozilla Common Voice 27.0, the corpus used here, validated pt-BR
+Speech-recognition systems usually report one score for "Portuguese". Portuguese is an official language in
+nine countries, and its two main standards, **European (pt-PT)** and **Brazilian (pt-BR)**, are pronounced
+differently (the African and Asian varieties generally follow the European written norm). This project compares
+pt-PT and pt-BR, the only varieties labelled in the data. Open speech data comes mostly from Brazil. In Mozilla Common Voice 27.0, the corpus used here, validated pt-BR
 speech outnumbers pt-PT **38 to 1 in clips (35 to 1 in hours)**.
 
 This project asks what that imbalance does to an open model, OpenAI's **Whisper**, and whether the problem
