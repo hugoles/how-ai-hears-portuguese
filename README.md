@@ -2,29 +2,29 @@
 
 **Measuring, locating and reducing a speech-recognition gap caused by imbalanced data**
 
-Individual project for *Artificial Intelligence and Society* (Master in Artificial Intelligence, University of Porto, 2026/2027).
-Author: **Hugo Coutinho de Castro Dutra**.
+Author: **Hugo Coutinho de Castro Dutra** (Faculty of Sciences, University of Porto).
 
 ---
 
 ## Why this project
 
 Speech-recognition systems usually report one score for "Portuguese". Portuguese is an official language in
-nine countries, and its two main standards, **European (pt-PT)** and **Brazilian (pt-BR)**, are pronounced
-differently (the African and Asian varieties generally follow the European written norm). This project compares
-pt-PT and pt-BR, the only varieties labelled in the data. Open speech data comes mostly from Brazil. In Mozilla Common Voice 27.0, the corpus used here, validated pt-BR
-speech outnumbers pt-PT **38 to 1 in clips (35 to 1 in hours)**.
+nine countries; its two main standards, **European (pt-PT)** and **Brazilian (pt-BR)**, are pronounced
+differently. This project compares these two because they are the only varieties labelled in the data. Open
+speech data comes mostly from Brazil: in Mozilla Common Voice 27.0, validated pt-BR speech outnumbers pt-PT
+**38 to 1 in clips (35 to 1 in hours)**.
 
-This project asks what that imbalance does to an open model, OpenAI's **Whisper**, and whether the problem
-can be fixed. It combines four topics of the course: **imbalanced data**, **bias and fairness**,
-**data-centric AI** and **missing data**.
+The project looks at what this imbalance does to an open model, OpenAI's **Whisper**, and how the gap can be
+reduced. It uses ideas from **imbalanced data**, **bias and fairness**, **data documentation** and
+**missing data**.
 
 | | Question | Short answer |
 |---|---|---|
-| **RQ1** | Is there a gap between the varieties, and does the overall score hide it? | **Yes.** WER 70.4% (pt-PT) vs 59.6% (pt-BR), 23 points on *identical sentences*. The dataset-weighted "Portuguese" score (59.8%) hides it completely. |
-| **RQ2** | Are under-represented regional accents served worse, in both countries? | **In Brazil, yes** (1.6× between regions). **In Portugal it cannot be measured**: only Lisbon has enough data, and missing labels are *not* missing at random. |
-| **RQ3** | Where and why do errors accumulate: which words, which sounds? | **Substitutions in short function words** (*ele* 82% wrong in pt-PT vs 23% in pt-BR), consistent with European **vowel reduction**. The model does not "Brazilianize" spelling; the reading prompts do. |
-| **RQ4** | Can more or better data close the gap? | **More pt-PT data, yes:** all 1,606 clips cut pt-PT error by 11 points and nearly close the gap. **Majority (pt-BR) data widens it**; oversampling makes things worse. The corpus runs out of pt-PT data before the fix is complete. |
+| **Q1** | Who is in the data? | **Very few people.** 433 pt-BR and 51 pt-PT speakers, but the effective number of speakers is 8.1 and 6.2; one speaker has 26% of the pt-BR clips. Brazil has 5 measurable regions, Portugal 1. |
+| **Q2** | Is the model equally accurate for both varieties, and does one overall score show it? | **Yes.** WER 70.4% (pt-PT) vs 59.6% (pt-BR), 23 points on *identical sentences*. The dataset-weighted "Portuguese" score (59.8%) hides it completely. |
+| **Q3** | What about regional accents? | **In Brazil, yes** (1.6× between regions). **In Portugal it cannot be measured**: only Lisbon has enough data, and missing labels are *not* missing at random. |
+| **Q4** | Where do the errors come from? | **Substitutions in short function words** (*ele* 82% wrong in pt-PT vs 23% in pt-BR), consistent with European **vowel reduction**. The model does not "Brazilianize" spelling; the reading prompts do. |
+| **Q5** | How can the gap be reduced? | **More pt-PT data, yes:** all 1,606 clips cut pt-PT error by 11 points and nearly close the gap. **Majority (pt-BR) data widens it**; oversampling makes things worse. The corpus runs out of pt-PT data before the fix is complete. |
 
 <p align="center">
   <img src="figures/fig1_reweighting_curve.png" width="48%" alt="Overall WER depends on the weight given to pt-PT">
@@ -49,14 +49,14 @@ can be fixed. It combines four topics of the course: **imbalanced data**, **bias
 
 | Notebook | What it does | Hardware | Time |
 |---|---|---|---|
-| [`01_data_audit`](notebooks/01_data_audit.ipynb) | Data profiling before any modelling: imbalance, speaker concentration, regional coverage, missing labels, sentence overlap, spelling markers | CPU | < 1 min |
+| [`01_data_audit`](notebooks/01_data_audit.ipynb) | **Q1**: data profiling before any modelling: imbalance, speaker concentration, regional coverage, missing labels, sentence overlap, spelling markers | CPU | < 1 min |
 | [`02_inference_baseline`](notebooks/02_inference_baseline.ipynb) | Evaluation set (≤ 50 clips per speaker), extracts only those clips, transcribes 6,803 clips with Whisper tiny. Resumable | CPU | ~30 min |
-| [`03_exp1_gap_aggregation`](notebooks/03_exp1_gap_aggregation.ipynb) | **RQ1**: WER per variety with speaker-bootstrap CIs, tests, four aggregation schemes, cap sensitivity, matched sentences, controlled regression | CPU | ~1 min |
-| [`04_exp2_subgroups`](notebooks/04_exp2_subgroups.ipynb) | **RQ2**: WER per region, gender, age; per-speaker spread; coverage vs error; do speakers with missing labels differ? | CPU | ~1 min |
-| [`05_exp3_error_analysis`](notebooks/05_exp3_error_analysis.ipynb) | **RQ3**: error types, hallucinations, word classes, per-word gaps and confusions, Brazilianization probes | CPU | ~1 min |
-| [`06a_exp4_prepare_data`](notebooks/06a_exp4_prepare_data.ipynb) | **RQ4** prep: speaker-disjoint splits, training sets per condition, a bundle for Colab | CPU | ~5 min |
-| [`06b_exp4_finetune`](notebooks/06b_exp4_finetune.ipynb) | **RQ4**: fine-tunes Whisper tiny under 10 data conditions (20 runs; only the data changes). Resumable | **GPU** (free Colab T4) | ~2 h |
-| [`06c_exp4_analysis`](notebooks/06c_exp4_analysis.ipynb) | **RQ4** analysis: corpus vs robust (capped) WER, paired bootstrap CIs, learning curve, same-budget comparisons, leakage check | CPU | < 1 min |
+| [`03_exp1_gap_aggregation`](notebooks/03_exp1_gap_aggregation.ipynb) | **Q2**: WER per variety with speaker-bootstrap CIs, tests, four aggregation schemes, cap sensitivity, matched sentences, controlled regression | CPU | ~1 min |
+| [`04_exp2_subgroups`](notebooks/04_exp2_subgroups.ipynb) | **Q3**: WER per region, gender, age; per-speaker spread; coverage vs error; do speakers with missing labels differ? | CPU | ~1 min |
+| [`05_exp3_error_analysis`](notebooks/05_exp3_error_analysis.ipynb) | **Q4**: error types, hallucinations, word classes, per-word gaps and confusions, Brazilianization probes | CPU | ~1 min |
+| [`06a_exp4_prepare_data`](notebooks/06a_exp4_prepare_data.ipynb) | **Q5** prep: speaker-disjoint splits, training sets per condition, a bundle for Colab | CPU | ~5 min |
+| [`06b_exp4_finetune`](notebooks/06b_exp4_finetune.ipynb) | **Q5**: fine-tunes Whisper tiny under 10 data conditions (20 runs; only the data changes). Resumable | **GPU** (free Colab T4) | ~2 h |
+| [`06c_exp4_analysis`](notebooks/06c_exp4_analysis.ipynb) | **Q5** analysis: corpus vs robust (capped) WER, paired bootstrap CIs, learning curve, same-budget comparisons, leakage check | CPU | < 1 min |
 
 ---
 

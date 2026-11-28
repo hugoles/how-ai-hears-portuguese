@@ -1,7 +1,7 @@
 """Helpers for loading Common Voice metadata (TSV files).
 
 Common Voice TSVs contain free text (sentences, accents) with quotes and other
-characters that break default CSV parsing, so we read everything as raw strings.
+characters that break default CSV parsing, so everything is read as raw strings.
 """
 from __future__ import annotations
 
@@ -46,7 +46,7 @@ def normalize_variant(value: str) -> str:
     `variant`, so the code keeps that name; the report says "variety". Regional
     *accents* inside a variety live in the separate `accents` column (see accents_map.py).
 
-    The exact strings in the release are not documented, so we match keywords.
+    The exact strings in the release are not documented, so keywords are matched.
     'brasil' is checked first because 'Português Brasileiro' also contains
     'portugu'. Unknown non-empty values become 'other'; inspect them in the audit.
     """

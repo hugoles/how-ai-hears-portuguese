@@ -2,11 +2,11 @@
 
 Terminology: the `variant` column gives the national *variety* (pt-PT / pt-BR). The
 `accents` column describes the *regional accent* inside that variety, e.g. Porto vs
-Lisbon, or North-East vs South Brazil. This answers the teacher's question about
-under-represented regions in both countries.
+Lisbon, or North-East vs South Brazil. It is used to test whether regions with little
+data are recognized worse, in both countries.
 
 The `accents` field is self-reported free text, so this mapping is a documented
-*research decision*: put the final version in the report appendix.
+*research decision*, documented here.
 
 How it works
 ------------
