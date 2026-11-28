@@ -1,0 +1,9 @@
+region,speakers,clips,zero-shot,ptPT_all,mix_50_50_all,ptBR_control_all
+no label,71,348,60.5,53.09,50.69,50.08
+BR-South-East,34,214,55.76,52.68,49.45,52.3
+BR-North-East,13,100,52.68,51.51,47.45,44.34
+unmapped,9,56,48.62,38.87,41.78,43.26
+BR-South,11,53,67.81,61.88,60.04,61.31
+mixed,5,19,57.26,52.65,51.44,50.04
+BR-Centre-West,3,12,35.58,35.0,26.71,33.61
+BR-North,4,10,74.77,46.41,51.89,48.71

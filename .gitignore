@@ -1,0 +1,23 @@
+# Dataset: re-hosting / re-sharing is forbidden by the Common Voice terms
+data/raw/
+data/processed/
+*.tsv
+*.tar.gz
+*.mp3
+*.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# The report (paper) is submitted separately, not published here
+report/
+
+# Private working notes and course material (not for publication)
+PROJECT_PLAN.md
+report/REPORT_PLAN.md
+AIS_Individual_Assignment.pdf
+
+# Personal study page (published as a private artifact)
+study/

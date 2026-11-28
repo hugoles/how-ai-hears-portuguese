@@ -1,0 +1,5 @@
+﻿,pt-PT weight,overall WER_%,hidden gap vs pt-PT (points),inside pt-BR's 95% CI?
+dataset-proportional (naive),0.025727180830616342,59.83186784030882,10.561756888017669,True
+evaluation-set proportional,0.09966191386153168,60.633368878302214,9.760255850024272,True
+equal weight (macro),0.5,64.97329652034975,5.420328207976738,False
+worst group,,70.39362472832649,0.0,False

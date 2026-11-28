@@ -1,0 +1,11 @@
+﻿condition,tier,rows,unique clips,speakers,largest speaker share %,pt-PT rows
+zero-shot,core,0,0,0,,0
+ptPT_random_250,core,250,250,15,33.6,250
+ptPT_all,core,1606,1606,24,36.612702366127024,1606
+ptBR_control_all,core,1606,1606,85,35.18057285180573,0
+ptPT_concentrated_250,core,250,250,1,100.0,250
+ptPT_diverse_250,core,250,250,24,7.6,250
+ptPT_random_100,optional,100,100,13,35.0,100
+ptPT_random_500,optional,500,500,15,36.0,500
+ptPT_oversampled_250,optional,250,25,9,32.0,250
+mix_50_50_all,optional,1606,1606,90,17.68368617683686,803

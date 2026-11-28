@@ -1,0 +1,6 @@
+﻿budget,concentrated_speakers,diverse_k5_speakers,diverse_k10_speakers,diverse_k20_speakers,diverse_k50_speakers
+100,1,20.0,10.0,5.0,2.0
+200,1,,,10.0,4.0
+250,1,,,13.0,5.0
+500,1,,,,
+1000,3,,,,

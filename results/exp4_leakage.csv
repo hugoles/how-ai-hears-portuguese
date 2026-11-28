@@ -1,0 +1,11 @@
+condition,% pt-PT test clips seen,capped pt-PT all,capped pt-PT unseen only,% pt-BR test clips seen,capped pt-BR all,capped pt-BR unseen only
+zero-shot,0.0,64.65,64.65,0.0,57.68,57.68
+ptPT_random_100,0.0,65.01,65.01,0.37,59.87,59.92
+ptPT_random_250,0.5,62.36,62.42,0.99,57.13,57.48
+ptPT_random_500,1.0,61.08,61.19,1.23,55.36,55.76
+ptPT_all,5.47,53.72,53.69,5.91,52.02,53.06
+ptPT_concentrated_250,0.5,63.5,63.82,0.62,59.87,60.11
+ptPT_diverse_250,1.0,64.47,64.62,1.23,57.46,57.86
+ptPT_oversampled_250,0.0,67.82,67.82,0.12,61.52,61.59
+mix_50_50_all,2.99,55.41,55.67,2.96,49.64,50.13
+ptBR_control_all,1.49,61.26,61.26,3.08,49.96,50.49

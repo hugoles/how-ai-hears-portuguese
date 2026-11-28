@@ -1,0 +1,13 @@
+﻿,value
+"('pt-BR', 'clips')",137.0
+"('pt-BR', 'speakers')",97.0
+"('pt-BR', 'WER_% (matched sentences)')",57.726269315673285
+"('pt-PT', 'clips')",129.0
+"('pt-PT', 'speakers')",31.0
+"('pt-PT', 'WER_% (matched sentences)')",82.62411347517731
+sentences (pairs),128.0
+mean paired gap (points),23.492304136835386
+median paired gap (points),14.28571428571429
+% sentences where pt-PT is worse,54.6875
+% sentences where pt-PT is better,28.90625
+Wilcoxon p,0.008033422263925831

@@ -1,0 +1,10 @@
+﻿,value
+gap speaker-avg WER (points),15.400850791068898
+permutation p (means),0.15678432156784322
+gap speaker-median WER (points),11.317460317460315
+permutation p (medians),0.05449455054494551
+Mann-Whitney U,13972.0
+Mann-Whitney p,0.0019248487243982198
+rank-biserial r (effect size),0.26540777974007157
+median speaker WER pt-BR (%),55.666666666666664
+median speaker WER pt-PT (%),66.98412698412697

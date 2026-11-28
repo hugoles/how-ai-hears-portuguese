@@ -1,0 +1,3 @@
+﻿variety,ger_ref,ger_hyp,gerunds per 1k ref words (reference),gerunds per 1k ref words (Whisper output),output / reference
+pt-BR,356,404,10.02929907595222,11.381564119900833,1.1348314606741574
+pt-PT,35,36,8.691333498882543,8.93965731313633,1.0285714285714285

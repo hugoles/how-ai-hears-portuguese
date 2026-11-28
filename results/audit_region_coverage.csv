@@ -1,0 +1,14 @@
+﻿variant_norm,region,clips,speakers,share_of_variant_%,measurable
+pt-BR,no label,39942,219,58.3691363437089,False
+pt-BR,BR-South,17378,36,25.395294461493496,True
+pt-BR,BR-South-East,8990,86,13.13751278678942,True
+pt-BR,unmapped,1066,28,1.5577962881776999,False
+pt-BR,BR-North-East,543,31,0.79351161771153,True
+pt-BR,BR-North,206,12,0.30103755662721027,True
+pt-BR,mixed,162,14,0.2367382726874178,False
+pt-BR,BR-Centre-West,143,7,0.20897267280432558,True
+pt-PT,no label,1074,26,59.4355285002767,False
+pt-PT,unmapped,487,6,26.950747094631986,False
+pt-PT,PT-Lisbon,152,7,8.411732152739347,True
+pt-PT,PT-North,85,11,4.703929164360819,False
+pt-PT,mixed,9,1,0.49806308799114557,False

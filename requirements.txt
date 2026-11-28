@@ -1,0 +1,15 @@
+# Notebooks 01 (audit) and 02 (inference). Install: uv venv && uv pip install -r requirements.txt
+# Later steps will add: datasets, accelerate (fine-tuning); optional: phonemizer (+ espeak-ng), shap
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+jupyter
+nbconvert
+ipykernel
+torch>=2.2            # CPU build is enough for whisper-tiny inference
+transformers>=4.40
+soundfile>=0.12       # reads Common Voice mp3 (libsndfile >= 1.1)
+librosa>=0.10         # resampling to 16 kHz
+jiwer>=3.0            # WER / CER
+scipy>=1.11           # statistical tests
+statsmodels>=0.14     # regression with speaker-clustered standard errors

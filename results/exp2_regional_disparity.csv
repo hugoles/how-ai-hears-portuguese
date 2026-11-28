@@ -1,0 +1,3 @@
+﻿variety,measurable regions,best,best WER_%,worst,worst WER_%,gap (points),ratio worst/best,CIs overlap?,note
+pt-BR,5,BR-Centre-West,45.65217391304348,BR-South,72.90661070304301,27.254436789999538,1.5970019487333231,False,
+pt-PT,1,,,,,,,,fewer than 2 measurable regions: no regional comparison possible

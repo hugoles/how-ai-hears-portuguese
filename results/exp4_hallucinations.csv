@@ -1,0 +1,11 @@
+condition,halluc % pt-BR,halluc % pt-PT
+zero-shot,3.82,2.99
+ptPT_random_100,1.48,1.99
+ptPT_random_250,0.86,1.0
+ptPT_random_500,0.62,1.49
+ptPT_all,1.52,0.83
+ptPT_concentrated_250,2.46,1.33
+ptPT_diverse_250,1.03,1.33
+ptPT_oversampled_250,1.85,1.0
+mix_50_50_all,1.35,1.0
+ptBR_control_all,1.11,1.66

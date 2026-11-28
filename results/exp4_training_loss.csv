@@ -1,0 +1,10 @@
+condition,epochs,loss_step0,loss_step200,loss_final
+ptPT_random_100,64.0,1.933,0.002,0.001
+ptPT_random_250,25.6,1.778,0.009,0.004
+ptPT_random_500,12.8,1.851,0.1,0.032
+ptPT_all,3.985,1.849,0.36,0.375
+ptPT_concentrated_250,25.6,1.62,0.008,0.004
+ptPT_diverse_250,25.6,1.612,0.01,0.004
+ptPT_oversampled_250,25.6,1.583,0.0,0.0
+mix_50_50_all,3.985,1.63,0.413,0.27
+ptBR_control_all,3.985,1.449,0.334,0.207
