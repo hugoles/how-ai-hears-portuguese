@@ -9,8 +9,8 @@ Author: **Hugo Coutinho de Castro Dutra** (Faculty of Sciences, University of Po
 ## Why this project
 
 Speech-recognition systems usually report one score for "Portuguese". Portuguese is an official language in
-nine countries; its two main standards, **European (pt-PT)** and **Brazilian (pt-BR)**, are pronounced
-differently. This project compares these two because they are the only varieties labelled in the data. Open
+nine countries, each with its own variety. This project compares two of them, **European (pt-PT)** and
+**Brazilian (pt-BR)** Portuguese, because they are the only varieties labelled in the data. Open
 speech data comes mostly from Brazil: in Mozilla Common Voice 27.0, validated pt-BR speech outnumbers pt-PT
 **38 to 1 in clips (35 to 1 in hours)**.
 
